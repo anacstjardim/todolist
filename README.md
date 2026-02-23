@@ -2,6 +2,8 @@
 
 A simple interactive to-do list built with HTML, CSS, and JavaScript. Week 4 bootcamp project.
 
+https://anacstjardim.github.io/todolist/ 
+
 ## What it does
 
 - Add tasks by typing in the input and clicking Add or pressing Enter
@@ -27,3 +29,4 @@ A simple interactive to-do list built with HTML, CSS, and JavaScript. Week 4 boo
 - HTML5
 - CSS3
 - JavaScript 
+
